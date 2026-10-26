@@ -1,6 +1,6 @@
 
 BACKEND      : cuda
-OPS          : gemm
+OPS          : gemm hemm her2k herk herkx symm syr2k syrk syrkx trmm trsm trtrmm
 OZ2_BACKENDS : FP8 INT8
 CUDA_PATH    : /usr/local/cuda
 COMPILER     : nvcc
