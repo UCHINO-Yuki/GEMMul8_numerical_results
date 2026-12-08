@@ -1,0 +1,20 @@
+
+BACKEND      : cuda
+OPS          : gemm hemm her2k herk herkx symm syr2k syrk syrkx trmm trsm trtrmm
+OZ2_BACKENDS : FP8 INT8
+CUDA_PATH    : /usr/local/cuda
+COMPILER     : nvcc
+HOST_CXX     : /usr/bin/g++
+HOST_CXX_VER : g++ (GCC) 11.5.0 20240719 (Red Hat 11.5.0-14)
+GPU_ARCH     : 120
+CPU          : AMD Ryzen 7 3700X 8-Core Processor;     
+CPU_CORES    : 8;     
+CPU_THREADS  : 8;     
+
+NVIDIA-SMI version  : 620.70.06
+NVML version        : 620.70
+DRIVER version      : Deprecated, see "KMD version" instead
+CUDA version        : Deprecated, see "CUDA UMD version" instead
+KMD version         : 620.70.06
+CUDA UMD version    : 13.5
+
